@@ -1,0 +1,25 @@
+{
+  "name": "dros-core-ts",
+  "version": "7.2.0",
+  "description": "Dharma Reasoning OS (DROS) Standard Micro-kernel - TypeScript Edition",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node dist/test/core.test.js"
+  },
+  "keywords": [
+    "dros",
+    "buddhist",
+    "reasoning",
+    "microkernel",
+    "knowledge-graph",
+    "offline-ai"
+  ],
+  "author": "Jimmy Chen & Antigravity",
+  "license": "AGPL-3.0",
+  "devDependencies": {
+    "@types/node": "^25.9.0",
+    "typescript": "^5.0.0"
+  }
+}
